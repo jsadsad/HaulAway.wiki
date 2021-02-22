@@ -3,7 +3,7 @@
 * Joshua Sadsad  - Team Lead
 * Lena Shin  - Backend Lead
 * Fabio Bortone  - Frontend Lead
-* Dmitrii An - Flex
+* Dmitrii An - Frontend/Backend Flex
 
 ## Day 1
 
