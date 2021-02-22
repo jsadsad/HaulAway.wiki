@@ -5,8 +5,6 @@
 * Fabio Bortone  - Frontend Lead
 * Dmitrii An - Flex
 
-# Work Breakdown
-
 ## Day 1
 
 * Set Up - (All)
