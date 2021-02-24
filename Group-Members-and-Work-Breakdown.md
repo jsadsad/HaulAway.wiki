@@ -17,15 +17,15 @@
 * Jobs SchemaTable + Routes. Joining with 'users' (Josh, Lena)
 * Users Show(Profile) Page (Fabio)
 * Job Form Post (Dmitrii)
-* Add seeds (All)
 
 ## Day 3
 
-* Jobs Index Component + Container (Lena, Fabio)
-* Reviews SchemaModel(Fabio, Dmitrii)
-* Job Show Component (Fabio, Lena)
-* Job Index Item Component (Josh)
-* AWS Setup to upload Pictures (Josh)
+* AWS Photos on Users Profile Page and Jobs Show Page (Josh)
+* Job Reducer + Home Page Skele + Job Index (Lena)
+* Works on CSS bugs (Fabio)
+* Errors on jobs form (Dimi)
+* ReviewsSchema MODEL ROUTES (DIMI, FABIO)
+* Add seeds (All)
 
 ## Day 4
 
