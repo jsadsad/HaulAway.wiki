@@ -21,15 +21,17 @@
 
 ## Day 3
 
-* Jobs Index Component (Lena)
-* Job Index Item Component (Dmitrii)
-* Job Show Component (Fabio)
+* Jobs Index Component + Container (Lena, Fabio)
+* Reviews SchemaModel(Fabio, Dmitrii)
+* Job Show Component (Fabio, Lena)
+* Job Index Item Component (Josh)
 * AWS Setup to upload Pictures (Josh)
 
 ## Day 4
 
 * React Google Maps (Josh, Lena)
-* Styling the Google Maps on the Job show page. (Dmitrii)
+* Styling the Google Maps on the Job show page. (Josh)
+* Implements reviews on User show page (Dmitrii)
 * Home Page Styling (Fabio)
 
 ## Day 5
