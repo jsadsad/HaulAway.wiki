@@ -30,8 +30,9 @@
 ## Day 4
 
 * React Google Maps (Josh, Lena)
-* Styling the Google Maps on the Job show page. (Josh)
-* Implements reviews on User show page (Dmitrii)
+* Styling the Google Maps on the Job show page. (Josh, Lena)
+* Connecting Users with other users
+* Implements reviews on User show page (Dmitrii, Fabio)
 * Home Page Styling (Fabio)
 
 ## Day 5
