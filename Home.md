@@ -1,6 +1,6 @@
 Welcome to the HaulAway wiki!
 
-[Live!](https://haulaway.herokuapp.com/#/)
+Live: [HaulAway](https://haulaway.herokuapp.com/#/)
 
 [Background and Overview](https://github.com/jsadsad/HaulAway/wiki/Background-and-Overview)
 
