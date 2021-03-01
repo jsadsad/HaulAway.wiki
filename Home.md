@@ -2,10 +2,12 @@ Welcome to the HaulAway wiki!
 
 Live: [HaulAway](https://haulaway.herokuapp.com/#/)
 
-[Background and Overview](https://github.com/jsadsad/HaulAway/wiki/Background-and-Overview)
+## Design Documents
 
-[Group Members and Breakdown](https://github.com/jsadsad/HaulAway/wiki/Group-Members-and-Work-Breakdown)
+* [Background and Overview](https://github.com/jsadsad/HaulAway/wiki/Background-and-Overview)
 
-[Functionality and MVPs](https://github.com/jsadsad/HaulAway/wiki/Functionality-and-MVP)
+* [Group Members and Breakdown](https://github.com/jsadsad/HaulAway/wiki/Group-Members-and-Work-Breakdown)
 
-[Technologies and Technical Challenges](https://github.com/jsadsad/HaulAway/wiki/Technologies-and-Technical-Challenges)
+* [Functionality and MVPs](https://github.com/jsadsad/HaulAway/wiki/Functionality-and-MVP)
+
+* [Technologies and Technical Challenges](https://github.com/jsadsad/HaulAway/wiki/Technologies-and-Technical-Challenges)
